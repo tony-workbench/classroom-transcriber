@@ -1,0 +1,23 @@
+.venv/
+cache/
+Transcribe/
+*.app/
+__pycache__/
+*.pyc
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.mp4
+*.aiff
+*.log
+.DS_Store
+first-test/
+*.srt
+processing-log.txt
+.summary-venv/
+.rollback/
+.whisper-mlx-venv/
+classroom-audio-*/
+# Lecture recordings kept next to the code
+recordings/
